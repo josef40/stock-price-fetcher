@@ -5,16 +5,9 @@ body {
     margin: 0;
 }
 
-header {
-    background-color: #161925;
-    height: 100px;
-    align-items: center;
-    padding-left: 20px;
-    display: flex;
-}
-
 h1 {
-    margin: 0px;
+    text-align: center;
+    margin: 32px 20px 20px;
 }
 
 main {
