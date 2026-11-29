@@ -1,4 +1,4 @@
-# 📊 Market Data Service
+# 📊 Stock Price Fetcher
 
 A Spring Boot app that integrates with Finnhub API to fetch and display stock market data.
 
@@ -12,18 +12,18 @@ A Spring Boot app that integrates with Finnhub API to fetch and display stock ma
 
 ## 📐 Project Structure
 ```
-market-data-service/
+stock-price-fetcher/
 └── src/
     └── main/
         ├── java/
         │   └── com/
         │       └── josef/
-        │           └── marketdataservice/
+        │           └── stockpricefetcher/
         │               ├── controller/
-        │               │   └── MarketController.java
+        │               │   └── AppController.java
         │               ├── service/
-        │               │   └── MarketService.java
-        │               └── MarketApplication.java
+        │               │   └── AppService.java
+        │               └── App.java
         └── resources/
             └── static/
                 ├── index.html
@@ -32,6 +32,6 @@ market-data-service/
 ```
 
 ## 🚀 Getting Started
-1. Run `MarketApplication.java`
+1. Run `App.java`
 2. Open **http://localhost:8080**
 3. Enter a ticker and click "Get Price"

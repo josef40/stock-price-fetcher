@@ -1,10 +1,10 @@
-package com.josef.marketdataservice;
+package com.josef.stockpricefetcher;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class MarketApplicationTests {
+class AppTests {
 
 	@Test
 	void contextLoads() {

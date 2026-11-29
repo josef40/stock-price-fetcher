@@ -1,11 +1,11 @@
-package com.josef.marketdataservice.service;
+package com.josef.stockpricefetcher.service;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
 
 @Service
-public class MarketService {
+public class AppService {
 
     @Value("${finnhub.api.key}")
     private String key;
