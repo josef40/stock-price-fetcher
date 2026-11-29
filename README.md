@@ -1,6 +1,6 @@
 # 📊 Market Data Service
 
-A Spring Boot application that integrates with Finnhub API to fetch and display stock market data.
+A Spring Boot app that integrates with Finnhub API to fetch and display stock market data.
 
 ## 🧬 Architecture
 * **Frontend:** HTML, CSS, JavaScript
